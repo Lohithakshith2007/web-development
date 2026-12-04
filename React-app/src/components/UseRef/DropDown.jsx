@@ -8,7 +8,7 @@ export default function DropDown() {
     if (dropRef.current && !dropRef.current.contains(event.target)) {
       setIsOpen(false);
       return;
-    }    
+    }
   }
 
   useEffect(() => {
@@ -20,15 +20,21 @@ export default function DropDown() {
   }, []);
 
   return (
-    <div ref={dropRef} >
-      <button onClick={()=>{setIsOpen((prev)=>!prev)}}>{isOpen ? "close" : "open"}</button>
-        {isOpen ? (
-          <div style={{border:'2px solid black',width:'30%'}}>
-            <h6>profile</h6>
-            <h6>settings</h6>
-            <h6>logout</h6>
-          </div>
-        ) : null}
+    <div ref={dropRef}>
+      <button
+        onClick={() => {
+          setIsOpen((prev) => !prev);
+        }}
+      >
+        {isOpen ? "close" : "open"}
+      </button>
+      {isOpen ? (
+        <div style={{ border: "2px solid black", width: "30%" }}>
+          <h6>profile</h6>
+          <h6>settings</h6>
+          <h6>logout</h6>
+        </div>
+      ) : null}
     </div>
   );
 }

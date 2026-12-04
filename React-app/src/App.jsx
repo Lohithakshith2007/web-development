@@ -50,6 +50,8 @@ import PreviousValueTracker from "./components/UseRef/PreviousValueTracker.jsx";
 
 import DropDown from "./components/UseRef/DropDown.jsx";
 
+import APIdebounce from "./components/UseEffect/APIDebounce.jsx";
+
 function App() {
   const isLoggedIn = true;
 
@@ -191,7 +193,10 @@ function App() {
       {/* <PreviousValueTracker /> */}
 
       {/* DropDown exercise */}
-      <DropDown />
+      {/* <DropDown /> */}
+
+      {/* API Debounce exercise */}
+      <APIdebounce />
 
 
     </>

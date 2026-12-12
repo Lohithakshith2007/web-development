@@ -1,12 +1,12 @@
 import { useState } from "react";
 import "./App.css";
-import CartUI from "./components/07_context-API/CartUI/CartUI.jsx";
+import Counter from "./components/08_useReducer/Counter";
 
 function App() {
   
   return (
     <>
-      <CartUI/>
+      <Counter/>
     </>
   );
 }

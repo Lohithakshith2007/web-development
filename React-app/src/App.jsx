@@ -1,12 +1,12 @@
 import { useState } from "react";
 import "./App.css";
-import Counter from "./components/08_useReducer/Counter";
+import ManageUser from "./components/08_useReducer/ManageUser"
 
 function App() {
   
   return (
     <>
-      <Counter/>
+      <ManageUser/>
     </>
   );
 }

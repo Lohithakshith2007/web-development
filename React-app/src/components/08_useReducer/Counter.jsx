@@ -4,7 +4,7 @@ function Reducer(state, action) {
     switch(action.type){
         case "increment": return state+1;
         case "decrement": return state-1;
-        case "cust_incr": return state+action.payload;
+        case "cust_incr": return state+Number(action.payload);
         case "reset": return 0
         default: return state
     }
@@ -22,9 +22,7 @@ export default function Counter() {
       <button onClick={() => dispatchCount({ type: "decrement" })}>
         decrement
       </button>
-      <button onClick={() => dispatchCount({ type: "cust_incr", payload: 5 })}>
-        increment 5
-      </button>
+      <input type="number" onChange={(e)=>dispatchCount({type: "cust_incr", payload: e.target.value})} />
       <button onClick={() => dispatchCount({ type: "reset" })}>reset</button>
     </>
   );

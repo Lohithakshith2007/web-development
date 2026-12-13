@@ -1,12 +1,12 @@
 import { useState } from "react";
 import "./App.css";
-import ManageUser from "./components/08_useReducer/ManageUser"
+import TaskManager from "./components/08_useReducer/TaskManager";
 
 function App() {
   
   return (
     <>
-      <ManageUser/>
+      <TaskManager/>
     </>
   );
 }

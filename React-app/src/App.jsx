@@ -1,12 +1,13 @@
 import { useState } from "react";
 import "./App.css";
-import TaskManager from "./components/08_useReducer/TaskManager";
+import Free from "./free"
+import Counter from "./components/09_customHooks/Counter";
 
 function App() {
   
   return (
     <>
-      <TaskManager/>
+      <Counter/>
     </>
   );
 }

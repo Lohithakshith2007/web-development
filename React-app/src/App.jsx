@@ -1,13 +1,13 @@
 import { useState } from "react";
 import "./App.css";
 import Free from "./free"
-import Counter from "./components/09_customHooks/Counter";
+import UserPref from "./components/09_customHooks/UserPref";
 
 function App() {
   
   return (
     <>
-      <Counter/>
+      <UserPref/>
     </>
   );
 }

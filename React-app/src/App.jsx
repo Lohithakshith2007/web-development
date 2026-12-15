@@ -1,13 +1,13 @@
 import { useState } from "react";
 import "./App.css";
 import Free from "./free"
-import UseFetch from "./components/09_customHooks/Usefetch";
+import ProductSearch from "./components/09_customHooks/ProductSearch";
 
 function App() {
   
   return (
     <>
-    <UseFetch/>
+    <ProductSearch/>
     </>
   );
 }

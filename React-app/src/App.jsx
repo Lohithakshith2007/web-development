@@ -1,13 +1,14 @@
-import { useState } from "react";
 import "./App.css";
 import Free from "./free";
 import { BrowserRouter } from "react-router";
-import Application from "./components/10_ReactRouter/DynamicRoute";
+import AppRoutes from "./components/10_ReactRouter/ApplicationDetails/AppRoutes";
+import Apps from "./components/10_ReactRouter/ApplicationDetails/Apps";
 
 function App() {
   return (
     <BrowserRouter>
-      <Application />
+      <Apps />
+      <AppRoutes />
     </BrowserRouter>
   );
 }
